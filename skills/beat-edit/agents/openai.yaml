@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beat Edit"
+  short_description: "Монтаж коротких видео под ритм музыки"
+  default_prompt: "Используй $beat-edit, чтобы смонтировать вертикальный эдит под приложенный трек."
